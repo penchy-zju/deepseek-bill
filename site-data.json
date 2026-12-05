@@ -4905,9 +4905,45 @@
     },
     "name": "高鹏程"
    }
+  },
+  "2026-12-05": {
+   "sk-97420***********************c434": {
+    "masked": "sk-97420***********************c434",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 134071552,
+      "cache_miss": 564350,
+      "cost": {
+       "cache_hit": "2.68143104",
+       "cache_miss": "0.564350",
+       "output": "0.395448",
+       "tool": "0"
+      },
+      "cost_total": "3.64122904",
+      "output": 98862,
+      "requests": 226,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 8
+     }
+    },
+    "name": "金胜利"
+   }
   }
  },
- "data_version": "1d0b5cc6ae42",
+ "data_version": "90b474d56ac7",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -4972,9 +5008,10 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
- "default_date": "2026-12-04",
+ "default_date": "2026-12-05",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -5039,7 +5076,8 @@
   "amount-2026-12-01.csv",
   "amount-2026-12-02.csv",
   "amount-2026-12-03.csv",
-  "amount-2026-12-04.csv"
+  "amount-2026-12-04.csv",
+  "amount-2026-12-05.csv"
  ],
  "warnings": []
 }
