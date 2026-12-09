@@ -5125,9 +5125,91 @@
     },
     "name": "高鹏程"
    }
+  },
+  "2026-12-08": {
+   "sk-4589b***********************6263": {
+    "masked": "sk-4589b***********************6263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 210614528,
+      "cache_miss": 2386558,
+      "cost": {
+       "cache_hit": "7.84971008",
+       "cache_miss": "4.629025",
+       "output": "2.819980",
+       "tool": "0"
+      },
+      "cost_total": "15.29871508",
+      "output": 372634,
+      "requests": 614,
+      "tool_calls": 0
+     }
+    },
+    "name": "俞佳杰"
+   },
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 90072704,
+      "cache_miss": 1697131,
+      "cost": {
+       "cache_hit": "2.65815040",
+       "cache_miss": "2.403229",
+       "output": "7.355000",
+       "tool": "0"
+      },
+      "cost_total": "12.41637940",
+      "output": 1402711,
+      "requests": 870,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-87071***********************7263": {
+    "masked": "sk-87071***********************7263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 1187840,
+      "cache_miss": 77227,
+      "cost": {
+       "cache_hit": "0.04367616",
+       "cache_miss": "0.092954",
+       "output": "0.080812",
+       "tool": "0"
+      },
+      "cost_total": "0.21744216",
+      "output": 10604,
+      "requests": 21,
+      "tool_calls": 0
+     }
+    },
+    "name": "祁殷俏"
+   },
+   "sk-97420***********************c434": {
+    "masked": "sk-97420***********************c434",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 121442688,
+      "cache_miss": 173973,
+      "cost": {
+       "cache_hit": "3.05817088",
+       "cache_miss": "0.222949",
+       "output": "1.068848",
+       "tool": "0"
+      },
+      "cost_total": "4.34996788",
+      "output": 194788,
+      "requests": 235,
+      "tool_calls": 0
+     }
+    },
+    "name": "金胜利"
+   }
   }
  },
- "data_version": "b1bc46b82b74",
+ "data_version": "40283ea341d0",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -5195,9 +5277,10 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
- "default_date": "2026-12-07",
+ "default_date": "2026-12-08",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -5265,7 +5348,8 @@
   "amount-2026-12-04.csv",
   "amount-2026-12-05.csv",
   "amount-2026-12-06.csv",
-  "amount-2026-12-07.csv"
+  "amount-2026-12-07.csv",
+  "amount-2026-12-08.csv"
  ],
  "warnings": []
 }
