@@ -5323,9 +5323,105 @@
     },
     "name": "金胜利"
    }
+  },
+  "2026-12-10": {
+   "sk-4589b***********************6263": {
+    "masked": "sk-4589b***********************6263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 257171440,
+      "cache_miss": 489591,
+      "cost": {
+       "cache_hit": "7.99785408",
+       "cache_miss": "0.761487",
+       "output": "3.109996",
+       "tool": "0"
+      },
+      "cost_total": "11.86933708",
+      "output": 461238,
+      "requests": 808,
+      "tool_calls": 0
+     },
+     "tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0.040"
+      },
+      "cost_total": "0.040",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 8
+     }
+    },
+    "name": "俞佳杰"
+   },
+   "sk-63b33***********************c1e8": {
+    "masked": "sk-63b33***********************c1e8",
+    "models": {
+     "deepseek-v4-pro": {
+      "cache_hit": 2608000,
+      "cache_miss": 93157,
+      "cost": {
+       "cache_hit": "0.52546560",
+       "cache_miss": "0.8137395",
+       "output": "0.5503680",
+       "tool": "0"
+      },
+      "cost_total": "1.88957310",
+      "output": 28854,
+      "requests": 36,
+      "tool_calls": 0
+     }
+    },
+    "name": "陈巍文"
+   },
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 164359936,
+      "cache_miss": 1275822,
+      "cost": {
+       "cache_hit": "4.03945472",
+       "cache_miss": "1.557605",
+       "output": "2.055516",
+       "tool": "0"
+      },
+      "cost_total": "7.65257572",
+      "output": 340680,
+      "requests": 525,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-87071***********************7263": {
+    "masked": "sk-87071***********************7263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 7459712,
+      "cache_miss": 50087,
+      "cost": {
+       "cache_hit": "0.24816384",
+       "cache_miss": "0.093885",
+       "output": "0.187092",
+       "tool": "0"
+      },
+      "cost_total": "0.52914084",
+      "output": 26503,
+      "requests": 63,
+      "tool_calls": 0
+     }
+    },
+    "name": "祁殷俏"
+   }
   }
  },
- "data_version": "f97765364b06",
+ "data_version": "6f4d6601a47a",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -5395,9 +5491,10 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
- "default_date": "2026-12-09",
+ "default_date": "2026-12-10",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -5467,7 +5564,8 @@
   "amount-2026-12-06.csv",
   "amount-2026-12-07.csv",
   "amount-2026-12-08.csv",
-  "amount-2026-12-09.csv"
+  "amount-2026-12-09.csv",
+  "amount-2026-12-10.csv"
  ],
  "warnings": []
 }
