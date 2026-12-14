@@ -5535,9 +5535,65 @@
     },
     "name": "祁殷俏"
    }
+  },
+  "2026-12-13": {
+   "sk-63b33***********************c1e8": {
+    "masked": "sk-63b33***********************c1e8",
+    "models": {
+     "deepseek-v4-pro": {
+      "cache_hit": 3825536,
+      "cache_miss": 173825,
+      "cost": {
+       "cache_hit": "0.57383040",
+       "cache_miss": "0.7822125",
+       "output": "1.1038680",
+       "tool": "0"
+      },
+      "cost_total": "2.45991090",
+      "output": 81768,
+      "requests": 47,
+      "tool_calls": 0
+     }
+    },
+    "name": "陈巍文"
+   },
+   "sk-f09cc***********************dbd4": {
+    "masked": "sk-f09cc***********************dbd4",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 23002624,
+      "cache_miss": 121937,
+      "cost": {
+       "cache_hit": "0.46005248",
+       "cache_miss": "0.121937",
+       "output": "0.273160",
+       "tool": "0"
+      },
+      "cost_total": "0.85514948",
+      "output": 68290,
+      "requests": 100,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 10
+     }
+    },
+    "name": "高鹏程"
+   }
   }
  },
- "data_version": "f44441d3213d",
+ "data_version": "0054b2f16d2a",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -5609,9 +5665,10 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-13"
  ],
- "default_date": "2026-12-11",
+ "default_date": "2026-12-13",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -5683,7 +5740,8 @@
   "amount-2026-12-08.csv",
   "amount-2026-12-09.csv",
   "amount-2026-12-10.csv",
-  "amount-2026-12-11.csv"
+  "amount-2026-12-11.csv",
+  "amount-2026-12-13.csv"
  ],
  "warnings": []
 }
