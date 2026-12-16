@@ -5693,9 +5693,71 @@
     },
     "name": "金胜利"
    }
+  },
+  "2026-12-15": {
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 13579648,
+      "cache_miss": 267832,
+      "cost": {
+       "cache_hit": "0.27159296",
+       "cache_miss": "0.267832",
+       "output": "0.466000",
+       "tool": "0"
+      },
+      "cost_total": "1.00542496",
+      "output": 116500,
+      "requests": 126,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-6d55d***********************5262": {
+    "masked": "sk-6d55d***********************5262",
+    "models": {
+     "tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0.010"
+      },
+      "cost_total": "0.010",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 2
+     }
+    },
+    "name": "高鹏程"
+   },
+   "sk-87071***********************7263": {
+    "masked": "sk-87071***********************7263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 4877056,
+      "cache_miss": 282888,
+      "cost": {
+       "cache_hit": "0.19508224",
+       "cache_miss": "0.565776",
+       "output": "0.332984",
+       "tool": "0"
+      },
+      "cost_total": "1.09384224",
+      "output": 41623,
+      "requests": 52,
+      "tool_calls": 0
+     }
+    },
+    "name": "祁殷俏"
+   }
   }
  },
- "data_version": "e38d3120cd22",
+ "data_version": "a2fb748d62c7",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -5769,9 +5831,10 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
- "default_date": "2026-12-14",
+ "default_date": "2026-12-15",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -5845,7 +5908,8 @@
   "amount-2026-12-10.csv",
   "amount-2026-12-11.csv",
   "amount-2026-12-13.csv",
-  "amount-2026-12-14.csv"
+  "amount-2026-12-14.csv",
+  "amount-2026-12-15.csv"
  ],
  "warnings": []
 }
