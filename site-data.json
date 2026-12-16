@@ -5755,9 +5755,119 @@
     },
     "name": "祁殷俏"
    }
+  },
+  "2026-12-16": {
+   "Managed by Harness": {
+    "masked": "Managed by Harness",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 50752256,
+      "cache_miss": 963926,
+      "cost": {
+       "cache_hit": "1.01504512",
+       "cache_miss": "0.963926",
+       "output": "1.689364",
+       "tool": "0"
+      },
+      "cost_total": "3.66833512",
+      "output": 422341,
+      "requests": 333,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 107
+     }
+    },
+    "name": "Harness"
+   },
+   "sk-4589b***********************6263": {
+    "masked": "sk-4589b***********************6263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 9216,
+      "cache_miss": 1210,
+      "cost": {
+       "cache_hit": "0.00036864",
+       "cache_miss": "0.002420",
+       "output": "0.000136",
+       "tool": "0"
+      },
+      "cost_total": "0.00292464",
+      "output": 17,
+      "requests": 1,
+      "tool_calls": 0
+     }
+    },
+    "name": "俞佳杰"
+   },
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 6363136,
+      "cache_miss": 596608,
+      "cost": {
+       "cache_hit": "0.12726272",
+       "cache_miss": "0.596608",
+       "output": "0.530336",
+       "tool": "0"
+      },
+      "cost_total": "1.25420672",
+      "output": 132584,
+      "requests": 109,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 68
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-87071***********************7263": {
+    "masked": "sk-87071***********************7263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 1687424,
+      "cache_miss": 31163,
+      "cost": {
+       "cache_hit": "0.06749696",
+       "cache_miss": "0.062326",
+       "output": "0.088640",
+       "tool": "0"
+      },
+      "cost_total": "0.21846296",
+      "output": 11080,
+      "requests": 14,
+      "tool_calls": 0
+     }
+    },
+    "name": "祁殷俏"
+   }
   }
  },
- "data_version": "a2fb748d62c7",
+ "data_version": "4bfc184c00d7",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -5832,9 +5942,10 @@
   "2026-12-11",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
- "default_date": "2026-12-15",
+ "default_date": "2026-12-16",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -5909,7 +6020,8 @@
   "amount-2026-12-11.csv",
   "amount-2026-12-13.csv",
   "amount-2026-12-14.csv",
-  "amount-2026-12-15.csv"
+  "amount-2026-12-15.csv",
+  "amount-2026-12-16.csv"
  ],
  "warnings": []
 }
