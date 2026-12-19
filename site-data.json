@@ -6125,9 +6125,51 @@
     },
     "name": "祁殷俏"
    }
+  },
+  "2026-12-19": {
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 389504,
+      "cache_miss": 1359,
+      "cost": {
+       "cache_hit": "0.00779008",
+       "cache_miss": "0.001359",
+       "output": "0.004136",
+       "tool": "0"
+      },
+      "cost_total": "0.01328508",
+      "output": 1034,
+      "requests": 4,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-6d55d***********************5262": {
+    "masked": "sk-6d55d***********************5262",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 120511616,
+      "cache_miss": 952346,
+      "cost": {
+       "cache_hit": "2.41023232",
+       "cache_miss": "0.952346",
+       "output": "1.664544",
+       "tool": "0"
+      },
+      "cost_total": "5.02712232",
+      "output": 416136,
+      "requests": 276,
+      "tool_calls": 0
+     }
+    },
+    "name": "高鹏程"
+   }
   }
  },
- "data_version": "9e7c6e6bb230",
+ "data_version": "2efbcd2ea835",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -6205,9 +6247,10 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
- "default_date": "2026-12-18",
+ "default_date": "2026-12-19",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -6285,7 +6328,8 @@
   "amount-2026-12-15.csv",
   "amount-2026-12-16.csv",
   "amount-2026-12-17.csv",
-  "amount-2026-12-18.csv"
+  "amount-2026-12-18.csv",
+  "amount-2026-12-19.csv"
  ],
  "warnings": []
 }
