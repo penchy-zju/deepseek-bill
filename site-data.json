@@ -6167,9 +6167,85 @@
     },
     "name": "高鹏程"
    }
+  },
+  "2026-12-20": {
+   "Managed by Harness": {
+    "masked": "Managed by Harness",
+    "models": {
+     "asr": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0.00184161"
+      },
+      "cost_total": "0.00184161",
+      "output": 0,
+      "requests": 2,
+      "tool_calls": 17
+     }
+    },
+    "name": "Harness"
+   },
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 393728,
+      "cache_miss": 1342,
+      "cost": {
+       "cache_hit": "0.00787456",
+       "cache_miss": "0.001342",
+       "output": "0.003856",
+       "tool": "0"
+      },
+      "cost_total": "0.01307256",
+      "output": 964,
+      "requests": 2,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-6d55d***********************5262": {
+    "masked": "sk-6d55d***********************5262",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 454553472,
+      "cache_miss": 3167843,
+      "cost": {
+       "cache_hit": "9.09106944",
+       "cache_miss": "3.167843",
+       "output": "5.995564",
+       "tool": "0"
+      },
+      "cost_total": "18.25447644",
+      "output": 1498891,
+      "requests": 1188,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 1
+     }
+    },
+    "name": "高鹏程"
+   }
   }
  },
- "data_version": "2efbcd2ea835",
+ "data_version": "e7e4e57e995c",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -6248,9 +6324,10 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
- "default_date": "2026-12-19",
+ "default_date": "2026-12-20",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -6329,7 +6406,8 @@
   "amount-2026-12-16.csv",
   "amount-2026-12-17.csv",
   "amount-2026-12-18.csv",
-  "amount-2026-12-19.csv"
+  "amount-2026-12-19.csv",
+  "amount-2026-12-20.csv"
  ],
  "warnings": []
 }
