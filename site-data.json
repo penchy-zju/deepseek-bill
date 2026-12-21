@@ -6243,9 +6243,159 @@
     },
     "name": "高鹏程"
    }
+  },
+  "2026-12-21": {
+   "Managed by Harness": {
+    "masked": "Managed by Harness",
+    "models": {
+     "asr": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0.00021666"
+      },
+      "cost_total": "0.00021666",
+      "output": 0,
+      "requests": 1,
+      "tool_calls": 2
+     }
+    },
+    "name": "Harness"
+   },
+   "sk-4589b***********************6263": {
+    "masked": "sk-4589b***********************6263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 40351488,
+      "cache_miss": 2415278,
+      "cost": {
+       "cache_hit": "1.37349632",
+       "cache_miss": "4.445204",
+       "output": "1.294584",
+       "tool": "0"
+      },
+      "cost_total": "7.11328432",
+      "output": 171978,
+      "requests": 436,
+      "tool_calls": 0
+     },
+     "tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0.075"
+      },
+      "cost_total": "0.075",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 15
+     }
+    },
+    "name": "俞佳杰"
+   },
+   "sk-5cc8d***********************466f": {
+    "masked": "sk-5cc8d***********************466f",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 83517952,
+      "cache_miss": 494892,
+      "cost": {
+       "cache_hit": "3.34071808",
+       "cache_miss": "0.989784",
+       "output": "1.021312",
+       "tool": "0"
+      },
+      "cost_total": "5.35181408",
+      "output": 127664,
+      "requests": 255,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 20
+     }
+    },
+    "name": "闫毅"
+   },
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 4608,
+      "cache_miss": 15811,
+      "cost": {
+       "cache_hit": "0.00016384",
+       "cache_miss": "0.028075",
+       "output": "0.022352",
+       "tool": "0"
+      },
+      "cost_total": "0.05059084",
+      "output": 3481,
+      "requests": 15,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-6d55d***********************5262": {
+    "masked": "sk-6d55d***********************5262",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 166851072,
+      "cache_miss": 2697007,
+      "cost": {
+       "cache_hit": "6.67404288",
+       "cache_miss": "5.394014",
+       "output": "5.223848",
+       "tool": "0"
+      },
+      "cost_total": "17.29190488",
+      "output": 652981,
+      "requests": 590,
+      "tool_calls": 0
+     }
+    },
+    "name": "高鹏程"
+   },
+   "sk-87071***********************7263": {
+    "masked": "sk-87071***********************7263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 20028672,
+      "cache_miss": 136838,
+      "cost": {
+       "cache_hit": "0.70998272",
+       "cache_miss": "0.235076",
+       "output": "0.579848",
+       "tool": "0"
+      },
+      "cost_total": "1.52490672",
+      "output": 83719,
+      "requests": 95,
+      "tool_calls": 0
+     }
+    },
+    "name": "祁殷俏"
+   }
   }
  },
- "data_version": "e7e4e57e995c",
+ "data_version": "4d341bffad2f",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -6325,9 +6475,10 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
- "default_date": "2026-12-20",
+ "default_date": "2026-12-21",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -6407,7 +6558,8 @@
   "amount-2026-12-17.csv",
   "amount-2026-12-18.csv",
   "amount-2026-12-19.csv",
-  "amount-2026-12-20.csv"
+  "amount-2026-12-20.csv",
+  "amount-2026-12-21.csv"
  ],
  "warnings": []
 }
