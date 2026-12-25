@@ -7013,9 +7013,233 @@
     },
     "name": "丁莞尔"
    }
+  },
+  "2026-12-25": {
+   "sk-4589b***********************6263": {
+    "masked": "sk-4589b***********************6263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 18422016,
+      "cache_miss": 187660,
+      "cost": {
+       "cache_hit": "0.73688064",
+       "cache_miss": "0.375320",
+       "output": "0.477920",
+       "tool": "0"
+      },
+      "cost_total": "1.59012064",
+      "output": 59740,
+      "requests": 229,
+      "tool_calls": 0
+     }
+    },
+    "name": "俞佳杰"
+   },
+   "sk-5946a***********************9c4b": {
+    "masked": "sk-5946a***********************9c4b",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 602752,
+      "cache_miss": 58052,
+      "cost": {
+       "cache_hit": "0.01205504",
+       "cache_miss": "0.058052",
+       "output": "0.012756",
+       "tool": "0"
+      },
+      "cost_total": "0.08286304",
+      "output": 3189,
+      "requests": 12,
+      "tool_calls": 0
+     }
+    },
+    "name": "沈曲"
+   },
+   "sk-5cc8d***********************466f": {
+    "masked": "sk-5cc8d***********************466f",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 296499328,
+      "cache_miss": 1610362,
+      "cost": {
+       "cache_hit": "11.55234304",
+       "cache_miss": "2.826852",
+       "output": "3.745016",
+       "tool": "0"
+      },
+      "cost_total": "18.12421104",
+      "output": 475130,
+      "requests": 718,
+      "tool_calls": 0
+     }
+    },
+    "name": "闫毅"
+   },
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 613376,
+      "cache_miss": 1105,
+      "cost": {
+       "cache_hit": "0.01226752",
+       "cache_miss": "0.001105",
+       "output": "0.004196",
+       "tool": "0"
+      },
+      "cost_total": "0.01756852",
+      "output": 1049,
+      "requests": 3,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-6d55d***********************5262": {
+    "masked": "sk-6d55d***********************5262",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 30041472,
+      "cache_miss": 108612,
+      "cost": {
+       "cache_hit": "1.20165888",
+       "cache_miss": "0.217224",
+       "output": "1.354360",
+       "tool": "0"
+      },
+      "cost_total": "2.77324288",
+      "output": 169295,
+      "requests": 101,
+      "tool_calls": 0
+     }
+    },
+    "name": "高鹏程"
+   },
+   "sk-87071***********************7263": {
+    "masked": "sk-87071***********************7263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 571136,
+      "cache_miss": 61647,
+      "cost": {
+       "cache_hit": "0.02284544",
+       "cache_miss": "0.123294",
+       "output": "0.074912",
+       "tool": "0"
+      },
+      "cost_total": "0.22105144",
+      "output": 9364,
+      "requests": 12,
+      "tool_calls": 0
+     },
+     "deepseek-v4-pro": {
+      "cache_hit": 15232,
+      "cache_miss": 697666,
+      "cost": {
+       "cache_hit": "0.0045696",
+       "cache_miss": "6.278994",
+       "output": "0.151335",
+       "tool": "0"
+      },
+      "cost_total": "6.4348986",
+      "output": 5605,
+      "requests": 2,
+      "tool_calls": 0
+     }
+    },
+    "name": "祁殷俏"
+   },
+   "sk-930b8***********************7607": {
+    "masked": "sk-930b8***********************7607",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 11524224,
+      "cache_miss": 257694,
+      "cost": {
+       "cache_hit": "0.46096896",
+       "cache_miss": "0.515388",
+       "output": "0.863160",
+       "tool": "0"
+      },
+      "cost_total": "1.83951696",
+      "output": 107895,
+      "requests": 118,
+      "tool_calls": 0
+     }
+    },
+    "name": "朱钦辰"
+   },
+   "sk-97420***********************c434": {
+    "masked": "sk-97420***********************c434",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 18123776,
+      "cache_miss": 135665,
+      "cost": {
+       "cache_hit": "0.70761728",
+       "cache_miss": "0.175705",
+       "output": "0.465772",
+       "tool": "0"
+      },
+      "cost_total": "1.34909428",
+      "output": 61944,
+      "requests": 74,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 1
+     }
+    },
+    "name": "金胜利"
+   },
+   "sk-ff63d***********************6dea": {
+    "masked": "sk-ff63d***********************6dea",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 95911808,
+      "cache_miss": 1437228,
+      "cost": {
+       "cache_hit": "3.34874880",
+       "cache_miss": "2.718851",
+       "output": "2.789344",
+       "tool": "0"
+      },
+      "cost_total": "8.85694380",
+      "output": 383956,
+      "requests": 251,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 4
+     }
+    },
+    "name": "丁莞尔"
+   }
   }
  },
- "data_version": "a5fc32e90e82",
+ "data_version": "cf83f0b05d24",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -7099,9 +7323,10 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
- "default_date": "2026-12-24",
+ "default_date": "2026-12-25",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -7185,7 +7410,8 @@
   "amount-2026-12-21.csv",
   "amount-2026-12-22.csv",
   "amount-2026-12-23.csv",
-  "amount-2026-12-24.csv"
+  "amount-2026-12-24.csv",
+  "amount-2026-12-25.csv"
  ],
  "warnings": []
 }
