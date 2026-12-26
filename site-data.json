@@ -7237,9 +7237,51 @@
     },
     "name": "丁莞尔"
    }
+  },
+  "2026-12-26": {
+   "sk-4589b***********************6263": {
+    "masked": "sk-4589b***********************6263",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 100565248,
+      "cache_miss": 1139939,
+      "cost": {
+       "cache_hit": "2.01130496",
+       "cache_miss": "1.139939",
+       "output": "1.833360",
+       "tool": "0"
+      },
+      "cost_total": "4.98460396",
+      "output": 458340,
+      "requests": 1108,
+      "tool_calls": 0
+     }
+    },
+    "name": "俞佳杰"
+   },
+   "sk-6d55d***********************5262": {
+    "masked": "sk-6d55d***********************5262",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 4397184,
+      "cache_miss": 109873,
+      "cost": {
+       "cache_hit": "0.08794368",
+       "cache_miss": "0.109873",
+       "output": "0.250688",
+       "tool": "0"
+      },
+      "cost_total": "0.44850468",
+      "output": 62672,
+      "requests": 38,
+      "tool_calls": 0
+     }
+    },
+    "name": "高鹏程"
+   }
   }
  },
- "data_version": "cf83f0b05d24",
+ "data_version": "fdcea0007643",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -7324,9 +7366,10 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
- "default_date": "2026-12-25",
+ "default_date": "2026-12-26",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -7411,7 +7454,8 @@
   "amount-2026-12-22.csv",
   "amount-2026-12-23.csv",
   "amount-2026-12-24.csv",
-  "amount-2026-12-25.csv"
+  "amount-2026-12-25.csv",
+  "amount-2026-12-26.csv"
  ],
  "warnings": []
 }
