@@ -8239,9 +8239,79 @@
     },
     "name": "丁莞尔"
    }
+  },
+  "2027-01-01": {
+   "sk-68572***********************bfb9": {
+    "masked": "sk-68572***********************bfb9",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 101376,
+      "cache_miss": 1429,
+      "cost": {
+       "cache_hit": "0.00202752",
+       "cache_miss": "0.001429",
+       "output": "0.004116",
+       "tool": "0"
+      },
+      "cost_total": "0.00757252",
+      "output": 1029,
+      "requests": 2,
+      "tool_calls": 0
+     }
+    },
+    "name": "赵杭"
+   },
+   "sk-ff63d***********************6dea": {
+    "masked": "sk-ff63d***********************6dea",
+    "models": {
+     "deepseek-flash": {
+      "cache_hit": 2139136,
+      "cache_miss": 88457,
+      "cost": {
+       "cache_hit": "0.04278272",
+       "cache_miss": "0.088457",
+       "output": "0.055732",
+       "tool": "0"
+      },
+      "cost_total": "0.18697172",
+      "output": 13933,
+      "requests": 18,
+      "tool_calls": 0
+     },
+     "deepseek-v4-pro": {
+      "cache_hit": 2706560,
+      "cache_miss": 222446,
+      "cost": {
+       "cache_hit": "0.40598400",
+       "cache_miss": "1.0010070",
+       "output": "0.6906600",
+       "tool": "0"
+      },
+      "cost_total": "2.09765100",
+      "output": 51160,
+      "requests": 48,
+      "tool_calls": 0
+     },
+     "server-tool-search": {
+      "cache_hit": 0,
+      "cache_miss": 0,
+      "cost": {
+       "cache_hit": "0",
+       "cache_miss": "0",
+       "output": "0",
+       "tool": "0"
+      },
+      "cost_total": "0",
+      "output": 0,
+      "requests": 0,
+      "tool_calls": 8
+     }
+    },
+    "name": "丁莞尔"
+   }
   }
  },
- "data_version": "586c59197eb5",
+ "data_version": "20d865b2839a",
  "dates": [
   "2026-09-21",
   "2026-09-22",
@@ -8332,9 +8402,10 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
- "default_date": "2026-12-31",
+ "default_date": "2027-01-01",
  "source_files": [
   "amount-2026-09-21.csv",
   "amount-2026-09-22.csv",
@@ -8425,7 +8496,8 @@
   "amount-2026-12-28.csv",
   "amount-2026-12-29.csv",
   "amount-2026-12-30.csv",
-  "amount-2026-12-31.csv"
+  "amount-2026-12-31.csv",
+  "amount-2027-01-01.csv"
  ],
  "warnings": []
 }
